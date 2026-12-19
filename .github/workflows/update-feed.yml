@@ -1,0 +1,39 @@
+
+name: Update RSS Feeds
+
+on:
+  #schedule:
+  #  - cron: "*/15 * * * *"
+  repository_dispatch:
+    types: [release_published]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate feeds
+        env:
+          FEEDS: ${{ toJson(github.event.client_payload.feeds) }}
+        run: python filter_feed.py
+
+      - name: Publish feeds
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
