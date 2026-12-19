@@ -27,7 +27,11 @@ jobs:
       - name: Generate feeds
         env:
           FEEDS: ${{ toJson(github.event.client_payload.feeds) }}
-        run: python filter_feed.py
+          REPOSITORY: ${{ github.event.client_payload.repository }}
+        run: |
+          mkdir -p "public/$REPOSITORY"
+          python filter_feed.py
+          mv public/*.xml "public/$REPOSITORY/"
 
       - name: Publish feeds
         uses: peaceiris/actions-gh-pages@v4
@@ -35,3 +39,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
           publish_branch: gh-pages
+          keep_files: true
