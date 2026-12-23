@@ -1,20 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Release notes from retooled</title><link>https://github.com/KSP1Retooled/retooled/releases.atom</link><description>Filtered RSS feed</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en-US</language><lastBuildDate>Mon, 21 Dec 2026 06:19:26 +0000</lastBuildDate><item><title>1.13.0-rc42</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.0-rc42</link><description>&lt;h2&gt;Fixes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed an occasional crash if the game is exited while mesh bundles are loading.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where the astronaut complex and VAB crew list would be completely empty.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where female kerbal IVA portraits were completely black with deferred.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where staging an interstage would move the focus to the wrong stage.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where RP-1 science, reputation, and confidence tooltips would not appear.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where certain glyphs not covered by the UI font would render as placeholder boxes.&lt;/li&gt;
-&lt;li&gt;Fixed an issue with sky banding under HDR output.&lt;/li&gt;
-&lt;li&gt;Fixed some minor memory leaks in part sets and alarms&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;We now ship an experimental macos arm64 build. Note that it is basically unsupported by the modding ecosystem and many things will not work. You cannot yet install it through the launcher either.&lt;/li&gt;
-&lt;li&gt;We now ship a copy of &lt;a href="https://github.com/KSP1Retooled/com.saivs.plugin.mdi"&gt;com.saivs.plugin.mdi&lt;/a&gt;, which you can use if you want to experiment with MultiDrawIndirect.&lt;/li&gt;
-&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.0-rc42</guid><pubDate>Fri, 11 Dec 2026 02:10:02 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item><item><title>1.13.1-alpha.1</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.1</link><description>&lt;h2&gt;Mod Compatibility&lt;/h2&gt;
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Release notes from retooled</title><link>https://github.com/KSP1Retooled/retooled/releases.atom</link><description>Filtered RSS feed</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en-US</language><lastBuildDate>Wed, 23 Dec 2026 04:21:31 +0000</lastBuildDate><item><title>1.13.1-alpha.1</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.1</link><description>&lt;h2&gt;Mod Compatibility&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Brought back KSPCF's old patches to Assembly.GetTypes to protect mods that scan all loaded DLLs for types.&lt;/li&gt;
 &lt;li&gt;Add a compat shim for mods that call &lt;code&gt;Mesh.BakeMesh&lt;/code&gt; with integer instance ids instead of entity ids.&lt;/li&gt;
@@ -123,4 +108,8 @@
 &lt;li&gt;Better recover from NaN camera positions some mods produce.&lt;/li&gt;
 &lt;li&gt;A fix for inactive bodies still having visible terrain quads in some limited cases&lt;/li&gt;
 &lt;li&gt;A fix for CinematicShaders getting the wrong render size when using up/downscaling.&lt;/li&gt;
-&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.8</guid><pubDate>Mon, 21 Dec 2026 06:18:58 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item></channel></rss>
+&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.8</guid><pubDate>Mon, 21 Dec 2026 06:18:58 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item><item><title>1.13.1-alpha.9</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.9</link><description>&lt;h2&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Errors about missing materials or values now only log once per shader/thing, reducing logspam.&lt;/li&gt;
+&lt;li&gt;Mod built with Unity 6.7 LTS 1f1 Release.  We do not expect this will do anything exciting, but worth noting.&lt;/li&gt;
+&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.9</guid><pubDate>Wed, 23 Dec 2026 04:21:05 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item></channel></rss>
