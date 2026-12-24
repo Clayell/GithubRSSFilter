@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Release notes from retooled</title><link>https://github.com/KSP1Retooled/retooled/releases.atom</link><description>Filtered RSS feed</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en-US</language><lastBuildDate>Wed, 23 Dec 2026 04:21:31 +0000</lastBuildDate><item><title>1.13.1-alpha.1</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.1</link><description>&lt;h2&gt;Mod Compatibility&lt;/h2&gt;
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>Release notes from retooled</title><link>https://github.com/KSP1Retooled/retooled/releases.atom</link><description>Filtered RSS feed</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en-US</language><lastBuildDate>Thu, 24 Dec 2026 09:22:59 +0000</lastBuildDate><item><title>1.13.1-alpha.1</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.1</link><description>&lt;h2&gt;Mod Compatibility&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Brought back KSPCF's old patches to Assembly.GetTypes to protect mods that scan all loaded DLLs for types.&lt;/li&gt;
 &lt;li&gt;Add a compat shim for mods that call &lt;code&gt;Mesh.BakeMesh&lt;/code&gt; with integer instance ids instead of entity ids.&lt;/li&gt;
@@ -112,4 +112,17 @@
 &lt;ul&gt;
 &lt;li&gt;Errors about missing materials or values now only log once per shader/thing, reducing logspam.&lt;/li&gt;
 &lt;li&gt;Mod built with Unity 6.7 LTS 1f1 Release.  We do not expect this will do anything exciting, but worth noting.&lt;/li&gt;
-&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.9</guid><pubDate>Wed, 23 Dec 2026 04:21:05 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item></channel></rss>
+&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.9</guid><pubDate>Wed, 23 Dec 2026 04:21:05 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item><item><title>1.13.1-alpha.10</title><link>https://github.com/KSP1Retooled/retooled/releases/tag/1.13.1-alpha.10</link><description>&lt;h2&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;We now draw orbit lines in 2D when the map is zoomed out, as in stock.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Portraits will no longer be assigned to past crew members from undock events (was an issue with some mods)&lt;/li&gt;
+&lt;li&gt;Many TAA and DLSS/XeSS/FSR fixes.&lt;/li&gt;
+&lt;li&gt;Fixed window text sometimes drawing outside it's window.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for a THIRD Private Division / Squad Store 1.12.5 variant of KSP.&lt;/li&gt;
+&lt;/ul&gt;</description><guid isPermaLink="false">tag:github.com,2008:Repository/1422958612/1.13.1-alpha.10</guid><pubDate>Thu, 24 Dec 2026 09:22:15 +0000</pubDate><author>ksp1retooled-automation[bot]</author><media:thumbnail url="https://avatars.githubusercontent.com/u/343820181?s=60&amp;v=4" width="30" height="30" /></item></channel></rss>
